@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Quem está assistindo?</h1>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar modo claro/escuro" aria-pressed="false"></button>
+    </header>
+
+    <main>
+        <section class="profiles" aria-labelledby="profiles-heading">
+            <h2 id="profiles-heading" class="visually-hidden">Perfis de usuários</h2>
+            <ul class="profiles-list">
+                <li>
+                    <ul class="profiles-order">
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-nome="Lara" data-imagem="assets/perfil-1.jpeg">
+                                <figure>
+                                    <img src="assets/perfil-1.jpeg" alt="Menina estudante sorrindo">
+                                    <figcaption>Lara</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-nome="Edcley" data-imagem="assets/perfil-2.jpeg">
+                                <figure>
+                                    <img src="assets/perfil-2.jpeg" alt="Boné azul em fundo azul">
+                                    <figcaption>Edcley</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-nome="Carlos" data-imagem="assets/perfil-3.jpg">
+                                <figure>
+                                    <img src="assets/perfil-3.jpg" alt="Cachorro no campo">
+                                    <figcaption>Carlos</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile" data-nome="Patricia" data-imagem="assets/perfil-4.jpg">
+                                <figure>
+                                    <img src="assets/perfil-4.jpg" alt="Gato no quintal">
+                                    <figcaption>Patricia</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
